@@ -4,53 +4,82 @@
 <h3 align="center">Software Engineering Undergraduate | Aspiring DevOps Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+and+learning+every+day;Exploring+the+world+of+DevOps" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning.+Building.+Improving.;Exploring+Linux+and+DevOps;Building+my+Cloud+and+DevOps+Journey;Turning+ideas+into+reality." alt="Typing animation" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-DevOps-8A63D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Field-Software%20Engineering-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-success?style=for-the-badge" />
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Software Engineering undergraduate.
-- 💻 Interested in software development and infrastructure.
-- ☁️ Aspiring DevOps Engineer.
-- 🐧 Currently exploring Linux, Git and GitHub.
-- 🌱 Always learning and building something new.
+I'm a Software Engineering undergraduate interested in building software, understanding infrastructure and exploring the world of DevOps.
 
-### 🛠️ Currently Learning
+- 🎓 Studying Software Engineering.
+- ☁️ Working towards becoming a DevOps Engineer.
+- 🐧 Exploring Linux, system administration and command-line tools.
+- 💻 Interested in software development and cloud technologies.
+- 🌱 Learning something new every day.
 
-<p>
+### 🛠️ Technologies & Tools
+
+**Currently Learning**
+
+<p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
----
+**Areas I'm Interested In**
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
+<p align="left">
+  <img src="https://img.shields.io/badge/DevOps-0A0A0A?style=for-the-badge&logo=devops&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Automation-6A5ACD?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform%20Engineering-6A5ACD?style=for-the-badge" />
+</p>
 
-      <h3>📂 My Projects</h3>
+### 📂 Projects
 
-      - 🛍️ **Adora** – Working on a website for a small business.
-      - 📦 **StockVision** – An inventory management system project in development planning.
+| Project | Description | Status |
+|---|---|---|
+| 🛍️ **Adora** | Website for a small business, including frontend and backend development | In Progress |
+| 📦 **StockVision** | Inventory management and decision-support system | Planning |
 
-      <h3>🎯 My Goal</h3>
+### 🎯 My Goals
 
-      To become a skilled DevOps Engineer, build meaningful projects and continuously improve my technical abilities.
+- Strengthen my Linux and programming fundamentals.
+- Develop practical DevOps skills.
+- Explore Cloud and Platform Engineering.
+- Learn containerisation and orchestration with Docker and Kubernetes.
+- Understand cloud infrastructure and CI/CD pipelines.
+- Build meaningful projects and contribute to the developer community.
 
-    </td>
-    <td width="40%" align="center" valign="middle">
-     <img src="https://raw.githubusercontent.com/MN-AMMAR/MN-AMMAR/main/ammar-dev.png" width="320" alt="MN-AMMAR developer mascot">
-    </td>
-  </tr>
-</table>
+### 📊 My GitHub Journey
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MN-AMMAR&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MN-AMMAR&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
 <p align="center">
   <i>"Learning today. Building tomorrow."</i> 🚀
 </p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
 
