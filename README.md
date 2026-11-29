@@ -4,10 +4,6 @@
 <h3 align="center">Software Engineering Undergraduate | Aspiring DevOps Engineer</h3>
 
 <p align="center">
-  <img src="./ammar-dev.png" width="420" alt="MN-AMMAR developer mascot">
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+and+learning+every+day;Exploring+the+world+of+DevOps" alt="Typing animation" />
 </p>
 
@@ -30,14 +26,27 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-### 📂 My Projects
+---
 
-- 🛍️ **Adora** – Working on a website for a small business.
-- 📦 **StockVision** – An inventory management system project in development planning.
+<table>
+  <tr>
+    <td width="60%" valign="top">
 
-### 🎯 My Goal
+      <h3>📂 My Projects</h3>
 
-To become a skilled DevOps Engineer, build meaningful projects and continuously improve my technical abilities.
+      - 🛍️ **Adora** – Working on a website for a small business.
+      - 📦 **StockVision** – An inventory management system project in development planning.
+
+      <h3>🎯 My Goal</h3>
+
+      To become a skilled DevOps Engineer, build meaningful projects and continuously improve my technical abilities.
+
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="./ammar-dev.png" width="320" alt="MN-AMMAR developer mascot">
+    </td>
+  </tr>
+</table>
 
 ---
 
