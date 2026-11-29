@@ -4,6 +4,10 @@
 <h3 align="center">Software Engineering Undergraduate | Aspiring DevOps Engineer</h3>
 
 <p align="center">
+  <img src="./ammar-dev.png" width="420" alt="MN-AMMAR developer mascot">
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+and+learning+every+day;Exploring+the+world+of+DevOps" alt="Typing animation" />
 </p>
 
@@ -40,3 +44,4 @@ To become a skilled DevOps Engineer, build meaningful projects and continuously 
 <p align="center">
   <i>"Learning today. Building tomorrow."</i> 🚀
 </p>
+
