@@ -72,6 +72,20 @@ I'm a Software Engineering undergraduate interested in building software, unders
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MN-AMMAR&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
+### 🐍 Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MN-AMMAR/MN-AMMAR/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/MN-AMMAR/MN-AMMAR/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/MN-AMMAR/MN-AMMAR/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+
 ---
 
 <p align="center">
