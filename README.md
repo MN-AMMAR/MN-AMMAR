@@ -43,7 +43,7 @@
 
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./ammar-dev.png" width="320" alt="MN-AMMAR developer mascot">
+     <img src="https://raw.githubusercontent.com/MN-AMMAR/MN-AMMAR/main/ammar-dev.png" width="320" alt="MN-AMMAR developer mascot">
     </td>
   </tr>
 </table>
